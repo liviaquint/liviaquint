@@ -8,7 +8,7 @@
 Sou estudante do 2º ano do Ensino Médio, cursando o ensino técnico em Desenvolvimento de Sistemas pelo SENAI de Mogi das Cruzes. Durante meu curso, venho adquirindo conhecimentos em programação, banco de dados, desenvolvimento web e lógica de programação.
  </p>
  <p>
-   Também tenho experiência com a robótica, tendo participado da equipe Tecnovibe (2023 a 2024) na FIRST LEGO League Challenge e, atualmente, estou integrada na equipe Zangados na Olimpíada Brasileira de Robótica (OBR).Sou conhecida como uma estudante dedicada e sempre em busca de evolução, tanto acadêmica quanto pessoal. 
+   Também tenho experiência com a robótica, tendo participado da equipe Tecnovibe (2023 a 2024) na FIRST LEGO League Challenge e, atualmente, estou integrada na equipe Zangados na Olimpíada Brasileira de Robótica (OBR). Sou conhecida como uma estudante dedicada e sempre em busca de evolução, tanto acadêmica quanto pessoal. 
  </p>
  <p>
    Tenho bastante interesse por tecnologia e inovação, buscando constantemente me atualizar sobre novas tendências e ferramentas digitais.
